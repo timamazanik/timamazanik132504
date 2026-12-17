@@ -1,0 +1,4 @@
+flask==3.0.3
+numpy<2
+spacy==3.7.5
+pandas
